@@ -1,0 +1,271 @@
+body {
+  color: white;
+  background-color: black;
+  perspective: 10000px;
+}
+.table {
+  width: 500px;
+  height: 300px;
+  background: linear-gradient(180deg, #b87a4b, #8a532b);
+  border-radius: 8px;
+  transform: rotateX(1000deg);
+  position: relative;
+  margin-top: 300px;
+  margin-left: 30%;
+}
+.table::before,
+.table::after {
+  content: "";
+  position: absolute;
+  bottom: -140px;
+  width: 24px;
+  height: 140px;
+  background: #42240f;
+  transform-origin: top center;
+}
+.table::after {
+  right: 0px;
+}
+.cup {
+  background-color: rgb(154, 154, 181);
+  width: 50px;
+  height: 50px;
+  position: relative;
+  margin-left: calc(20% + 225px);
+  margin-top: -240px;
+  z-index: 1;
+}
+.cupp {
+  text-align: center;
+}
+.door {
+  background-color: #42240f;
+  width: 200px;
+  height: 500px;
+  margin-top: -400px;
+  margin-left: 40px;
+}
+.doorp {
+  color: #494505;
+  font-size: xx-large;
+  margin-left: 60px;
+}
+.handle {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(121, 24, 24);
+  border-radius: 30px;
+  margin-top: -250px;
+  margin-left: 200px;
+}
+.painting {
+  width: 100px;
+  height: 70px;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29kaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: -200px;
+  margin-left: 500px;
+}
+.trianglerope {
+  width: 0;
+  height: 0;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  border-bottom: 100px solid #014b4f70;
+  margin-top: 0px;
+  margin-left: 500px;
+}
+.innertriangle {
+  width: 0;
+  height: 0;
+  border-left: 40px solid transparent;
+  border-right: 40px solid transparent;
+  border-bottom: 90px solid rgb(91, 7, 7);
+  margin-left: 510px;
+  margin-top: -160px;
+}
+.pin {
+  width: 25px;
+  height: 25px;
+  background-color: rgb(67, 9, 9);
+  border-radius: 25px;
+  margin-top: -100px;
+  margin-left: -11px;
+}
+.paper1 {
+  background-color: white;
+  width: 40px;
+  height: 5px;
+  margin-left: 700px;
+  margin-top: 282px;
+}
+.paper2 {
+  background-color: white;
+  width: 40px;
+  height: 5px;
+  margin-left: 700px;
+  margin-top: -10.5px;
+}
+.paper3 {
+  background-color: white;
+  width: 40px;
+  height: 5px;
+  margin-left: 700px;
+  margin-top: -10.5px;
+}
+.paper4 {
+  background-color: white;
+  width: 40px;
+  height: 5px;
+  margin-left: 700px;
+  margin-top: -10.5px;
+}
+.paper5 {
+  background-color: white;
+  width: 40px;
+  height: 5px;
+  margin-left: 700px;
+  margin-top: -10.5px;
+}
+.paper6 {
+  background-color: white;
+  width: 40px;
+  height: 5px;
+  margin-left: 700px;
+  margin-top: -10.5px;
+}
+.guide {
+  background-color: green;
+  width: 300px;
+  height: 170px;
+  margin-left: 1200px;
+  margin-top: -400px;
+}
+.chairback {
+  width: 10px;
+  height: 100px;
+  background-color: rgb(112, 56, 9);
+  margin-top: 125px;
+  margin-left: 1150px;
+}
+.chairsit {
+  width: 100px;
+  height: 10px;
+  background-color: rgb(112, 56, 9);
+  margin-left: 1060px;
+}
+.chairbottom1 {
+  width: 15px;
+  height: 50px;
+  background-color: rgb(112, 56, 9);
+  margin-left: 1060px;
+}
+.chairbottom2 {
+  width: 15px;
+  height: 50px;
+  background-color: rgb(112, 56, 9);
+  margin-left: 1145px;
+  margin-top: -50px;
+}
+.orderbox {
+  width: 84px;
+  height: 80px;
+  background-color: rgb(161, 87, 27);
+  margin-left: 1062px;
+  margin-top: -158px;
+}
+.Refridge {
+  width: 180px;
+  height: 450px;
+  background-color: rgb(126, 108, 108);
+  margin-top: -306px;
+  margin-left: 265px;
+}
+.refridoor {
+  background-color: white;
+  width: 150px;
+  height: 425px;
+  margin-top: -440px;
+  margin-left: 280px;
+}
+.doorhandlefri {
+  width: 20px;
+  height: 100px;
+  background-color: #1e0549;
+  margin-top: -275px;
+  margin-left: 430px;
+}
+.frirack1 {
+  width: 150px;
+  height: 5px;
+  background-color: rgb(167, 231, 231);
+  margin-top: 50px;
+  margin-left: 280px;
+}
+.frirack2 {
+  width: 150px;
+  height: 5px;
+  background-color: rgb(167, 231, 231);
+  margin-top: -80px;
+  margin-left: 280px;
+}
+.frirack3 {
+  width: 150px;
+  height: 5px;
+  background-color: rgb(167, 231, 231);
+  margin-top: -80px;
+  margin-left: 280px;
+}
+.frirack4 {
+  width: 150px;
+  height: 5px;
+  background-color: rgb(167, 231, 231);
+  margin-top: -80px;
+  margin-left: 280px;
+}
+.bottle1 {
+  width: 30px;
+  height: 70px;
+  background-color: rgb(39, 33, 22);
+  margin-top: 275px;
+  margin-left: 285px;
+}
+.bottle1neck {
+  width: 10px;
+  height: 50px;
+  background-color: rgb(39, 33, 22);
+  margin-top: -120px;
+  margin-left: 295px;
+}
+.colddrinkfri1neck {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 20px solid lime;
+  margin-left: 325px;
+}
+.colddrinkfri1 {
+  width: 20px;
+  height: 50px;
+  background-color: lime;
+  margin-left: 325px;
+  margin-top: -25px;
+}
+.honey {
+  width: 40px;
+  height: 50px;
+  background-color: rgb(175, 57, 10);
+  border-radius: 10px;
+  margin-top: -425px;
+  margin-left: 375px;
+}
+.honeybcap {
+  background-color: grey;
+  width: 40px;
+  height: 10px;
+  border-radius: 10px;
+  margin-top: -60px;
+  margin-left: 375px;
+}
