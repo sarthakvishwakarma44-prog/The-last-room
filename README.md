@@ -27,15 +27,24 @@
 <hr>
 <h1>Future update</h1>
 <hr>
+<p>We may add future updates like -</p>
+<ul>
+  <li>Adding more puzzel update</li>
+  <li>More good look</li>
+</ul>
+<hr>
 <h1>Screenshot</h1>
 <hr>
 <img width="1917" height="542" alt="image" src="https://github.com/user-attachments/assets/9a9904a9-2e6c-46fe-a1fa-d82300c1df88" />
 <hr>
 <img width="1912" height="738" alt="image" src="https://github.com/user-attachments/assets/1621231f-95a0-4459-9fdf-f0fd2c084be7" />
 <hr>
-<p>We may add future updates like -</p>
-<ul>
-  <li>Adding more puzzel update</li>
-  <li>More good look</li>
-</ul>
+<h1>Setup instructions -</h1>
+<hr>
+<p><h4>Actually you don't need to setup this, you actually need a browser like chrome, edge or anyone and just open my GitHub link and yup you will able to play this game.</h4></p>
+<hr>
+<h1>Problems during creation</h1>
+<hr>
+<p><h4>The main problem during creating this puzzle is no use of JS, here is my task is make a game without using JS and only use CSS and HTML and that's make the creation more harder.</h4></p>
+<p><h4>But at last i completed the part 1 and rn am waiting for a approval then I will improve my project and add more puzzle rooms.</h4></p>
 <hr>
