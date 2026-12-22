@@ -1,0 +1,12 @@
+body {
+  color: white;
+  background-color: black;
+  perspective: 10000px;
+}
+.doororo {
+    background-color: rgb(97, 26, 26);
+    width: 200px;
+    height: 500px;
+    margin-top: 50px;
+    margin-left: 35px;
+}
