@@ -71,9 +71,69 @@ body {
   margin-top: -350px;
 }
 .paper1 {
-  background-color: white;
+  background-color: grey;
   width: 50px;
   height: 10px;
-  margin-top: -250px;
+  margin-top: -245px;
   margin-left: 1250px;
+  text-align: center;
+}
+.ironball {
+  background-color: grey;
+  width: 30px;
+  height: 30px;
+  margin-top: -5px;
+  margin-left: 1262px;
+  border-radius: 30px;
+  text-align: center;
+}
+.bottle {
+  background-color: green;
+  width: 15px;
+  height: 30px;
+  margin-top: -149px;
+  margin-left: 1315px;
+}
+.bottleneck {
+  background-color: green;
+  width: 5px;
+  height: 20px;
+  margin-top: -50px;
+  margin-left: 1320px;
+}
+.cup {
+  background-color: white;
+  width: 30px;
+  height: 50px;
+  margin-top: 115px;
+  margin-left: 1210px;
+  border-radius: 5px;
+  color: black;
+}
+.pic {
+  background-color: rgb(103, 24, 24);
+  width: 150px;
+  height: 100px;
+  margin-top: -400px;
+  margin-left: 500px;
+  border-radius: 5px;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29kaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.pin1 {
+  background-color: darkmagenta;
+  width: 30px;
+  height: 30px;
+  margin-top: -115px;
+  margin-left: 490px;
+  border-radius: 30px;
+}
+.pin2 {
+  background-color: darkmagenta;
+  width: 30px;
+  height: 30px;
+  margin-top: -30px;
+  margin-left: 635px;
+  border-radius: 30px;
 }
