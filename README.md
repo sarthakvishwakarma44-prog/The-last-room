@@ -48,5 +48,5 @@
 <h1>Problems during creation</h1>
 <hr>
 <p><h4>The main problem during creating this puzzle is no use of JS, here is my task is make a game without using JS and only use CSS and HTML and that's make the creation more harder.</h4></p>
-<p><h4>But at last i completed the part 1 and rn am waiting for a approval then I will improve my project and add more puzzle rooms.</h4></p>
+<p><h4>But at last i completed the part 1 and part 2 and rn am waiting for a approval then I will improve my project and add more puzzle rooms.</h4></p>
 <hr>
