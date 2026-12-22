@@ -39,6 +39,8 @@
 <hr>
 <img width="1912" height="738" alt="image" src="https://github.com/user-attachments/assets/1621231f-95a0-4459-9fdf-f0fd2c084be7" />
 <hr>
+<img width="1907" height="850" alt="image" src="https://github.com/user-attachments/assets/e7b259b4-f772-4b71-8857-d575a773d686" />
+<hr>
 <h1>Setup instructions -</h1>
 <hr>
 <p><h4>Actually you don't need to setup this, you actually need a browser like chrome, edge or anyone and just open my GitHub link and yup you will able to play this game.</h4></p>
