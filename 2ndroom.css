@@ -4,9 +4,76 @@ body {
   perspective: 10000px;
 }
 .doororo {
-    background-color: rgb(97, 26, 26);
-    width: 200px;
-    height: 500px;
-    margin-top: 50px;
-    margin-left: 35px;
+  background-color: rgb(97, 26, 26);
+  width: 200px;
+  height: 500px;
+  margin-top: 50px;
+  margin-left: 35px;
+}
+.doorhandle {
+  background-color: rgb(66, 0, 0);
+  width: 30px;
+  height: 30px;
+  margin-top: -260px;
+  border-radius: 30px;
+  margin-left: 190px;
+}
+.doorletter {
+  text-align: center;
+  font-size: xx-large;
+}
+.tableladder1 {
+  background-color: chocolate;
+  width: 150px;
+  height: 20px;
+  margin-left: 1200px;
+}
+.tableladder2 {
+  background-color: chocolate;
+  width: 150px;
+  height: 20px;
+  margin-left: 1200px;
+  margin-top: 50px;
+}
+.tableladder3 {
+  background-color: chocolate;
+  width: 150px;
+  height: 20px;
+  margin-left: 1200px;
+  margin-top: 50px;
+}
+.tableladder4 {
+  background-color: chocolate;
+  width: 150px;
+  height: 20px;
+  margin-left: 1200px;
+  margin-top: 50px;
+}
+.tableladder5 {
+  background-color: chocolate;
+  width: 150px;
+  height: 20px;
+  margin-left: 1200px;
+  margin-top: 50px;
+}
+.ladderbon1 {
+  background-color: chocolate;
+  width: 20px;
+  height: 350px;
+  margin-left: 1180px;
+  margin-top: -300px;
+}
+.ladderbon2 {
+  background-color: chocolate;
+  width: 20px;
+  height: 350px;
+  margin-left: 1350px;
+  margin-top: -350px;
+}
+.paper1 {
+  background-color: white;
+  width: 50px;
+  height: 10px;
+  margin-top: -250px;
+  margin-left: 1250px;
 }
