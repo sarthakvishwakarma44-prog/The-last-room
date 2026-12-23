@@ -53,3 +53,9 @@
 <h1>How was my old website looks like</h1>
 <p><h4>In my old website there is only 1 st room which are also in this website and here i added or created a second room as well and you can able to check it in commit history, my repo is public. I also replaced some lines of completed1.html and created some button for the next room.</h4></p>
 <p><h4>So at my last room there is only 1st room and now there is 1 st room as well as second room and i actually don't know how to open my old website after more commits so it's now your job if you wanna to see my old website so sorry for more work but now its your job to check it by going at commit history.</h4></p>
+<hr>
+<h1>How much hr, I actually worked</h1>
+<p><h4>Here is a screenshot of my first room time</h4></p>
+<img width="1464" height="558" alt="{61C60378-6314-4151-BC38-C64E9C03511D}" src="https://github.com/user-attachments/assets/f01ed290-aaa3-4e8c-85ac-bb14b198ff6b" />
+<p><h4>And this for second room</h4></p>
+<img width="1497" height="576" alt="{8B4D77C7-8941-4816-8F98-9958E79EB0AD}" src="https://github.com/user-attachments/assets/4159e33c-2328-47d1-892b-c93bd23be0f9" />
