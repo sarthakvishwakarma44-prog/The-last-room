@@ -50,3 +50,6 @@
 <p><h4>The main problem during creating this puzzle is no use of JS, here is my task is make a game without using JS and only use CSS and HTML and that's make the creation more harder.</h4></p>
 <p><h4>But at last i completed the part 1 and part 2 and rn am waiting for a approval then I will improve my project and add more puzzle rooms.</h4></p>
 <hr>
+<h1>How was my old website looks like</h1>
+<p><h4>In my old website there is only 1 st room which are also in this website and here i added or created a second room as well and you can able to check it in commit history, my repo is public. I also replaced some lines of completed1.html and created some button for the next room.</h4></p>
+<p><h4>So at my last room there is only 1st room and now there is 1 st room as well as second room and i actually don't know how to open my old website after more commits so it's now your job if you wanna to see my old website so sorry for more work but now its your job to check it by going at commit history.</h4></p>
